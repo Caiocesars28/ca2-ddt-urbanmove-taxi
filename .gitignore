@@ -1,0 +1,15 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.pptx
+
+# Build / Environment artifacts
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
