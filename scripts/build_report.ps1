@@ -172,7 +172,7 @@ $coverRows = @(
     (New-CoverTableRowXml -Label 'Student Number' -Value '2024285'),
     (New-CoverTableRowXml -Label 'Submission Deadline' -Value 'Sunday 13th December 2026 @ 11:59pm'),
     (New-CoverTableRowXml -Label 'Consultancy Scenario' -Value 'Robust Blockchain Solutions for UrbanMove Taxi Services (Ireland)'),
-    (New-CoverTableRowXml -Label 'GitHub Repository Link' -Value '[INSERT GITHUB REPOSITORY LINK HERE]' -HighlightPlaceholder),
+    (New-CoverTableRowXml -Label 'GitHub Repository Link' -Value 'https://github.com/Caiocesars28/ca2-ddt-urbanmove-taxi'),
     (New-CoverTableRowXml -Label 'Word Count (Body Text Only)' -Value '[To be finalised in Part 4 — Max 700 words]' -HighlightPlaceholder)
 ) -join "`n"
 
