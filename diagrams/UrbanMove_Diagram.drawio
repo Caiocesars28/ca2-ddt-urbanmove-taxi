@@ -1,0 +1,96 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="oOn_wI1LtzMd_bPEk2GL">
+    <mxGraphModel dx="1076" dy="531" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="app" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Passenger &amp;amp; NTA-Licensed Driver&lt;br&gt;(UrbanMove Mobile App)" vertex="1">
+          <mxGeometry height="45" width="206" x="458" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#181818,#181818);strokeColor=light-dark(#373737,#373737);strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="95" width="482" x="50" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="privacy-header" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;align=left;spacingLeft=9;fontSize=10;fontColor=light-dark(#B9B9B9,#B9B9B9);fillColor=light-dark(#222222,#222222);strokeColor=light-dark(#303030,#303030);" value="1. Passenger Privacy &amp;amp; GDPR Layer" vertex="1">
+          <mxGeometry height="23" width="480" x="51" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="security" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#181818,#181818);strokeColor=light-dark(#373737,#373737);strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="95" width="551" x="556" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="security-header" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;align=left;spacingLeft=9;fontSize=10;fontColor=light-dark(#B9B9B9,#B9B9B9);fillColor=light-dark(#222222,#222222);strokeColor=light-dark(#303030,#303030);" value="2. Data Security &amp;amp; Statutory Compliance" vertex="1">
+          <mxGeometry height="23" width="549" x="557" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="integrity" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#181818,#181818);strokeColor=light-dark(#373737,#373737);strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="95" width="891" x="116" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="integrity-header" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;align=left;spacingLeft=9;fontSize=10;fontColor=light-dark(#B9B9B9,#B9B9B9);fillColor=light-dark(#222222,#222222);strokeColor=light-dark(#303030,#303030);" value="3. Journey &amp;amp; Payment Integrity (UrbanMoveTaxi Smart Contract)" vertex="1">
+          <mxGeometry height="23" width="889" x="117" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="wallet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Pseudonymous Wallet IDs&lt;br&gt;(Zero PII Stored On-Chain)" vertex="1">
+          <mxGeometry height="46" width="163" x="63" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="offchain" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Off-Chain Encrypted Storage&lt;br&gt;(GPS &amp;amp; Personal Data — Supports Art. 17 Erasure)" vertex="1">
+          <mxGeometry height="46" width="272" x="247" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="crypto" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="ECDSA Digital Signatures &amp;amp; Keccak-256 Hashes&lt;br&gt;(Authentication &amp;amp; Tamper Resistance)" vertex="1">
+          <mxGeometry height="46" width="269" x="569" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="laws" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Taxi Regulation Act 2013 &amp;amp; DPA 2018&lt;br&gt;(NTA / SPSV Licence &amp;amp; Fare Verification)" vertex="1">
+          <mxGeometry height="46" width="234" x="860" y="207" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Immutable On-Chain Event Audit Trail&lt;br&gt;(RideBooked, RideStarted, PaymentReleased)" vertex="1">
+          <mxGeometry height="46" width="257" x="129" y="342" as="geometry" />
+        </mxCell>
+        <mxCell id="state" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Authoritative State Machine&lt;br&gt;(Available -&amp;gt; Booked -&amp;gt; InProgress -&amp;gt; Completed / Cancelled)" vertex="1">
+          <mxGeometry height="46" width="326" x="408" y="342" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="Automated Fare Escrow &amp;amp; Payout / Refund&lt;br&gt;(CEI Pattern &amp;amp; Verified .call Transfers)" vertex="1">
+          <mxGeometry height="46" width="237" x="757" y="342" as="geometry" />
+        </mxCell>
+        <mxCell id="outcome" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#272727,#272727);strokeColor=light-dark(#363636,#363636);fontColor=light-dark(#F1F1F1,#F1F1F1);fontSize=11;fontStyle=1;spacing=4;" value="4. Enhanced Passenger Satisfaction&lt;br&gt;Transparency | Verifiable Trust | Data Security | Full Compliance" vertex="1">
+          <mxGeometry height="46" width="345" x="389" y="439" as="geometry" />
+        </mxCell>
+        <mxCell id="booking-flow" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#777777,#777777);strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=0.335;exitY=1;entryX=0.5;entryY=0;" target="privacy">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="527" y="105" />
+              <mxPoint x="291" y="105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="updates-flow" edge="1" parent="1" source="app" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#777777,#777777);strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=0.67;exitY=1;entryX=0.5;entryY=0;" target="security">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="596" y="105" />
+              <mxPoint x="832" y="105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="privacy-flow" edge="1" parent="1" source="privacy" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#777777,#777777);strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;entryX=0.333;entryY=0;" target="integrity">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="291" y="296" />
+              <mxPoint x="413" y="296" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="security-flow" edge="1" parent="1" source="security" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#777777,#777777);strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;entryX=0.667;entryY=0;" target="integrity">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="832" y="296" />
+              <mxPoint x="710" y="296" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outcome-flow" edge="1" parent="1" source="integrity" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#777777,#777777);strokeWidth=1;endArrow=block;endFill=1;endSize=5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="outcome">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="booking-label" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#181818,#181818);strokeColor=light-dark(#303030,#303030);fontColor=light-dark(#BCBCBC,#BCBCBC);fontSize=9;spacing=3;" value="Booking Request &amp;amp; Fare Deposit" vertex="1">
+          <mxGeometry height="25" width="141" x="221" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="updates-label" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Arial;verticalAlign=middle;fillColor=light-dark(#181818,#181818);strokeColor=light-dark(#303030,#303030);fontColor=light-dark(#BCBCBC,#BCBCBC);fontSize=9;spacing=3;" value="Signed Confirmation &amp;amp; Ride Updates" vertex="1">
+          <mxGeometry height="25" width="152" x="755" y="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
